@@ -1,0 +1,12 @@
+/* FROSTFLOW Official Design Tokens — Brand Guideline v1.0 (Open-Source Safe Stack) */
+:root {
+  --ff-frosty-blue: #2A6DE0;
+  --ff-solar-yellow: #FFD07A;
+  --ff-gunmetal: #182E3C;
+  --ff-arctic-white: #FFFFFF;
+  --ff-steel-grey: #88929B;
+  --ff-glacier-mist: #E7F1FC;
+  --ff-warm-bloom: #FFEEE0;
+  --ff-font-display: "Montserrat", "FF Display Open", system-ui, sans-serif;
+  --ff-font-body: "Inter", "FF Sans Open", system-ui, sans-serif;
+}

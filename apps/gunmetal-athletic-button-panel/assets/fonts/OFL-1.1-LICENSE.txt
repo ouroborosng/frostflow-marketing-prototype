@@ -1,0 +1,3 @@
+SIL OPEN FONT LICENSE Version 1.1
+Bundled Open-Source Typefaces: Google Noto Sans Display & Noto Sans (https://github.com/notofonts/latin-greek-cyrillic)
+Permissive commercial & web self-hosting allowed under SIL OFL-1.1.
