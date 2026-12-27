@@ -2,7 +2,9 @@
 
 **狀態：待設計審閱（0 / 56 頁核准）** · [八站總覽](https://ouroborosng.github.io/frostflow-marketing-prototype/) · [逐頁審閱](#pages) · [意見追蹤](#feedback) · [決策紀錄](#decision)
 
-本輪要決定：正式站採用哪種視覺風格、如何呈現 Touch Panel 與 Button Panel，以及哪些頁面或元件需要調整。產品規格、品牌承諾與圖片授權已由專案方確認，本輪只審閱呈現方式。
+本輪要決定：正式站採用哪種視覺風格、如何呈現原計劃規格與當前實作規格，以及哪些頁面或元件需要調整。產品規格、品牌承諾與圖片授權已由專案方確認，本輪只審閱呈現方式。
+
+**規格版本用語：** 原計劃規格（Originally Planned Specification）對應現有 Touch Panel 原型；當前實作規格（Current Implementation Specification）對應現有 Button Panel 原型。面板形式與 RS‑485 僅用於硬體說明，不作為版本名稱；既有網址不變。
 
 ## 先確認審閱版本
 
@@ -12,8 +14,8 @@
 
 **下方連結指向 GitHub Pages 最新部署，不會鎖定版本。** 審閱前請從 [GitHub Pages 部署紀錄](https://github.com/ouroborosng/frostflow-marketing-prototype/actions/workflows/deploy-gh-pages.yml) 確認最近一次成功部署的 commit SHA，並填入上表，勿混用本機與線上結果。要查看本機版，請在專案根目錄執行 `npm run build:gh-pages`、`npx serve dist`，再開啟終端顯示的網址。也可直接開啟 `apps/portal-index.html`。
 
-1. 先固定同一種面板，比較四個首頁，避免把硬體偏好誤當成風格偏好。
-2. 再固定同一種風格，對照兩種面板的圖片、規格與操作說明。至少各看一次手機直向、橫向和桌面版。
+1. 先固定同一個規格版本，比較四個首頁，避免把硬體偏好誤當成風格偏好。
+2. 再固定同一種風格，對照原計劃規格與當前實作規格的圖片、規格與操作說明。至少各看一次手機直向、橫向和桌面版。
 3. 在逐頁表更新狀態。需修改的項目請填意見編號；同一問題若跨站出現，記一筆並列出適用範圍即可。
 
 ## 四種風格如何取捨
@@ -41,29 +43,29 @@
 
 點選狀態即可開啟該頁。編輯時只改連結文字，保留網址，例如 `待審` → `需修改 DR-01` → `待複審 DR-01` → `核准`。若決定不採用某版，標為 `不採用` 並在決策紀錄註明原因，不計入核准數。
 
-| 風格 | 面板 | Home | Why Cold | Spaces | Device | Support |
+| 風格 | 規格版本 | Home | Why Cold | Spaces | Device | Support |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gunmetal Athletic | Touch | [待審][gt-h] | [待審][gt-w] | [待審][gt-s] | [待審][gt-d] | [待審][gt-q] |
-| Gunmetal Athletic | Button | [待審][gb-h] | [待審][gb-w] | [待審][gb-s] | [待審][gb-d] | [待審][gb-q] |
-| Arctic Architectural | Touch | [待審][at-h] | [待審][at-w] | [待審][at-s] | [待審][at-d] | [待審][at-q] |
-| Arctic Architectural | Button | [待審][ab-h] | [待審][ab-w] | [待審][ab-s] | [待審][ab-d] | [待審][ab-q] |
-| Thermal Biosync | Touch | [待審][tt-h] | [待審][tt-w] | [待審][tt-s] | [待審][tt-d] | [待審][tt-q] |
-| Thermal Biosync | Button | [待審][tb-h] | [待審][tb-w] | [待審][tb-s] | [待審][tb-d] | [待審][tb-q] |
-| Cinematic Elements | Touch | [待審][ct-h] | [待審][ct-w] | [待審][ct-s] | [待審][ct-d] | [待審][ct-q] |
-| Cinematic Elements | Button | [待審][cb-h] | [待審][cb-w] | [待審][cb-s] | [待審][cb-d] | [待審][cb-q] |
+| Gunmetal Athletic | 原計劃規格 | [待審][gt-h] | [待審][gt-w] | [待審][gt-s] | [待審][gt-d] | [待審][gt-q] |
+| Gunmetal Athletic | 當前實作規格 | [待審][gb-h] | [待審][gb-w] | [待審][gb-s] | [待審][gb-d] | [待審][gb-q] |
+| Arctic Architectural | 原計劃規格 | [待審][at-h] | [待審][at-w] | [待審][at-s] | [待審][at-d] | [待審][at-q] |
+| Arctic Architectural | 當前實作規格 | [待審][ab-h] | [待審][ab-w] | [待審][ab-s] | [待審][ab-d] | [待審][ab-q] |
+| Thermal Biosync | 原計劃規格 | [待審][tt-h] | [待審][tt-w] | [待審][tt-s] | [待審][tt-d] | [待審][tt-q] |
+| Thermal Biosync | 當前實作規格 | [待審][tb-h] | [待審][tb-w] | [待審][tb-s] | [待審][tb-d] | [待審][tb-q] |
+| Cinematic Elements | 原計劃規格 | [待審][ct-h] | [待審][ct-w] | [待審][ct-s] | [待審][ct-d] | [待審][ct-q] |
+| Cinematic Elements | 當前實作規格 | [待審][cb-h] | [待審][cb-w] | [待審][cb-s] | [待審][cb-d] | [待審][cb-q] |
 
 ### 頁尾子頁｜Legal & Privacy
 
-| 風格 | 面板 | Wellness & Non-Medical Disclaimer | Strict Privacy Boundary |
+| 風格 | 規格版本 | Wellness & Non-Medical Disclaimer | Strict Privacy Boundary |
 | --- | --- | --- | --- |
-| Gunmetal Athletic | Touch | [待審][gt-l] | [待審][gt-p] |
-| Gunmetal Athletic | Button | [待審][gb-l] | [待審][gb-p] |
-| Arctic Architectural | Touch | [待審][at-l] | [待審][at-p] |
-| Arctic Architectural | Button | [待審][ab-l] | [待審][ab-p] |
-| Thermal Biosync | Touch | [待審][tt-l] | [待審][tt-p] |
-| Thermal Biosync | Button | [待審][tb-l] | [待審][tb-p] |
-| Cinematic Elements | Touch | [待審][ct-l] | [待審][ct-p] |
-| Cinematic Elements | Button | [待審][cb-l] | [待審][cb-p] |
+| Gunmetal Athletic | 原計劃規格 | [待審][gt-l] | [待審][gt-p] |
+| Gunmetal Athletic | 當前實作規格 | [待審][gb-l] | [待審][gb-p] |
+| Arctic Architectural | 原計劃規格 | [待審][at-l] | [待審][at-p] |
+| Arctic Architectural | 當前實作規格 | [待審][ab-l] | [待審][ab-p] |
+| Thermal Biosync | 原計劃規格 | [待審][tt-l] | [待審][tt-p] |
+| Thermal Biosync | 當前實作規格 | [待審][tb-l] | [待審][tb-p] |
+| Cinematic Elements | 原計劃規格 | [待審][ct-l] | [待審][ct-p] |
+| Cinematic Elements | 當前實作規格 | [待審][cb-l] | [待審][cb-p] |
 
 ### 每頁看什麼
 
@@ -102,7 +104,7 @@
 
 **目前未選定正式站設計。** 決策人應確認採用版本的七頁均已核准，或逐項列明接受的例外。保留先前輪次，變更決策時新增一列。
 
-| 輪次／版本 | 採用風格與理由 | 面板呈現方式 | 保留／淘汰的元素 | 例外或待辦編號 | 決策人／日期 | 結論 |
+| 輪次／版本 | 採用風格與理由 | 規格版本呈現方式 | 保留／淘汰的元素 | 例外或待辦編號 | 決策人／日期 | 結論 |
 | --- | --- | --- | --- | --- | --- | --- |
 | R1／待填 | 待決定 | 待決定 | — | — | — | 待審 |
 
