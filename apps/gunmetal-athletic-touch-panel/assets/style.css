@@ -227,6 +227,30 @@ body.theme-cinematic .eyebrow { color: #8BAFEE; }
 .telemetry-item span { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
 .telemetry-item strong { font-family: "Montserrat", "FF Display Open", sans-serif; font-size: 1.15rem; color: #FFFFFF; font-variant-numeric: tabular-nums; }
 
+/* Shared content constraints; the standalone layout.css composes each design. */
+main [id] { scroll-margin-top: 108px; }
+main :is(.intro, .visual, .description, .answers, .notice-copy, .card, .table-wrap) { min-width: 0; }
+main :is(.display-h1, .section-h2, h3, .card-num, .btn, summary) { overflow-wrap: anywhere; }
+main .btn { max-width: 100%; text-align: center; }
+main .visual { display: flex; flex-direction: column; gap: 12px; }
+main .description { display: flex; flex: 1; flex-direction: column; gap: 14px; }
+main .description .btn { align-self: flex-start; }
+main .visual .btn { align-self: center; }
+main .intro .lead-copy:last-child { margin-bottom: 0; }
+main.legal-page { max-width: none; }
+main .notice-copy { max-width: 65ch; }
+main .notice-copy p:first-child { margin-top: 0; }
+main .notice-title h1 { overflow-wrap: break-word; }
+@media (max-width: 640px) {
+  main:not(.index) .container { padding-inline: 18px; }
+  main .card, main .cta-banner { padding: 18px; }
+  main .cta-banner > div { min-width: 0; }
+  main .topo-flow { grid-template-columns: minmax(0, 1fr); }
+  main .topo-flow * { min-width: 0; overflow-wrap: anywhere; }
+  main .section-h2 { font-size: 1.65rem; }
+  main .btn { font-size: 0.77rem; padding-inline: 14px; }
+}
+
 /* Sections, Cards & Photography Pillars */
 .section-block { padding: 84px 0; border-bottom: 1px solid var(--border-subtle); }
 .section-header { margin-bottom: 40px; }

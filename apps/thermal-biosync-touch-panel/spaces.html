@@ -7,6 +7,7 @@
   <meta name="description" content="Configure the 190-litre FrostFlow Device for a 1:1 Single-Zone private shower or a 1:N Multi-Zone gym and clinical recovery centre using a 4.3-inch flush touchscreen panel—zero shared plunge-tub maintenance." />
   <link rel="icon" type="image/png" href="./assets/logo-mark-white.png" />
   <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/layout.css" />
 </head>
 <body class="theme-thermal">
   <header class="site-header">
@@ -25,17 +26,22 @@
     </div>
   </header>
 
-  <main>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="section-header">
+  <main class="thermal spaces">
+    <div class="container network-layout">
+      <div class="dashboard-lead">
+        <div class="intro">
           <div class="eyebrow">02 · SPACES &amp; CONFIGURATIONS</div>
-          <h1 class="display-h1" style="font-size:clamp(2rem,3.6vw,3.2rem);">ONE CORE DEVICE. BUILT FOR 1:1 &amp; 1:N SPACES.</h1>
+          <h1 class="display-h1">ONE CORE DEVICE. BUILT FOR 1:1 &amp; 1:N SPACES.</h1>
           <p class="lead-copy">FrostFlow does not split its engineering into watered-down home units or overcomplicated commercial rigs. The same 190-litre FrostFlow Device adapts seamlessly to single private shower bays or multi-zone recovery centres.</p>
         </div>
-
-        <div class="card" style="padding:28px; margin-bottom:36px;">
+        <nav class="section-index" aria-label="On this page">
+          <a href="./spaces.html#topology">Connections <span aria-hidden="true">↓</span></a>
+          <a href="./spaces.html#comparison">Comparison <span aria-hidden="true">↓</span></a>
+          <a href="./spaces.html#setups">Zone setups <span aria-hidden="true">↓</span></a>
+        </nav>
+      </div>
+      <section class="network" id="topology">
+        <div class="card">
           <span class="card-num">ARCHITECTURAL DEPLOYMENT TOPOLOGY · 1:1 SINGLE-ZONE &amp; 1:N MULTI-ZONE</span>
           <div class="topo-flow" role="region" aria-label="FrostFlow 1:1 Single-Zone and 1:N Multi-Zone Architecture Diagram">
             <div class="topo-core-box">
@@ -70,39 +76,8 @@
             </div>
           </div>
         </div>
-
-        <div class="grid-2">
-          <div class="card" id="single-zone">
-            <div class="media-box"><img src="./assets/space-1to1.jpg" alt="1:1 Single-Zone Setup" style="height:260px; width:100%; object-fit:cover;" /></div>
-            <span class="card-num">01 · 1:1 SINGLE-ZONE SETUP</span>
-            <h3>1× 190 L FrostFlow Device → 1× Dedicated Shower Zone</h3>
-            <p><strong>Ideal Environments:</strong> Private residential bathrooms, home gym ensuites, boutique hotel suites, personal coaching studios, and private physiotherapy rooms.</p>
-            <ul>
-              <li><strong>Zero Floor-Tub Footprint:</strong> Integrates directly into your shower bay without sacrificing floor area or structural slab load.</li>
-              <li><strong>1 cm Ultra-Slim Wall Profile:</strong> Features a 1 cm ultra-slim flush 4.3-inch full-colour touchscreen HMI with all wiring hidden inside internal wall conduit.</li>
-              <li><strong>Effortless Device Admin Control:</strong> Remotely monitor water temperature and toggle Active or Inactive mode via the FrostFlow App at no subscription cost.</li>
-            </ul>
-            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-1%20Single-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:1 Setup</a>
-          </div>
-
-          <div class="card" id="multi-zone">
-            <div class="media-box"><img src="./assets/space-1ton.jpg" alt="1:N Multi-Zone Setup" style="height:260px; width:100%; object-fit:cover;" /></div>
-            <span class="card-num">02 · 1:N MULTI-ZONE SETUP</span>
-            <h3>Central FrostFlow Device → Multiple Connected Shower Zones</h3>
-            <p><strong>Ideal Environments:</strong> Health clubs, CrossFit &amp; athletic performance centres, contrast-recovery studios, professional team facilities, and clinical sports-medicine centres.</p>
-            <ul>
-              <li><strong>Reliable Multi-Bay Scaling:</strong> Connects multiple shower bays via dual-mode Wi-Fi pairing & concealed RS-485 bus for smooth peak-hour throughput.</li>
-              <li><strong>Eliminate Plunge-Tub Labour:</strong> Fresh running chilled water removes daily draining, chemical balancing, filter scrubbing, and shared-water hygiene liability.</li>
-              <li><strong>Protected Authority &amp; Member Privacy:</strong> Authorised Device Admins manage setpoints from the FrostFlow App while local configuration stays locked against casual tampering; individual biometric data remains strictly private to each user.</li>
-            </ul>
-            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-Many%20Multi-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:N Setup</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" style="border-bottom:none;">
-      <div class="container">
+      </section>
+      <section class="comparison" id="comparison">
         <div class="section-header">
           <div class="eyebrow">CATEGORY COMPARISON</div>
           <h2 class="section-h2">FROSTFLOW ICE SHOWER VS. TRADITIONAL PLUNGE TUBS.</h2>
@@ -140,8 +115,42 @@
             </tbody>
           </table>
         </div>
-      </div>
-    </section>
+      </section>
+      <section class="setups" id="setups">
+        <article class="card setup" id="single-zone">
+          <div class="visual">
+            <div class="media-box"><img src="./assets/space-1to1.jpg" alt="1:1 Single-Zone Setup" style="height:260px; width:100%; object-fit:cover;" /></div>
+          </div>
+          <div class="description">
+            <span class="card-num">01 · 1:1 SINGLE-ZONE SETUP</span>
+            <h3>1× 190 L FrostFlow Device → 1× Dedicated Shower Zone</h3>
+            <p><strong>Ideal Environments:</strong> Private residential bathrooms, home gym ensuites, boutique hotel suites, personal coaching studios, and private physiotherapy rooms.</p>
+            <ul>
+              <li><strong>Zero Floor-Tub Footprint:</strong> Integrates directly into your shower bay without sacrificing floor area or structural slab load.</li>
+              <li><strong>1 cm Ultra-Slim Wall Profile:</strong> Features a 1 cm ultra-slim flush 4.3-inch full-colour touchscreen HMI with all wiring hidden inside internal wall conduit.</li>
+              <li><strong>Effortless Device Admin Control:</strong> Remotely monitor water temperature and toggle Active or Inactive mode via the FrostFlow App at no subscription cost.</li>
+            </ul>
+            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-1%20Single-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:1 Setup</a>
+          </div>
+        </article>
+        <article class="card setup" id="multi-zone">
+          <div class="visual">
+            <div class="media-box"><img src="./assets/space-1ton.jpg" alt="1:N Multi-Zone Setup" style="height:260px; width:100%; object-fit:cover;" /></div>
+          </div>
+          <div class="description">
+            <span class="card-num">02 · 1:N MULTI-ZONE SETUP</span>
+            <h3>Central FrostFlow Device → Multiple Connected Shower Zones</h3>
+            <p><strong>Ideal Environments:</strong> Health clubs, CrossFit &amp; athletic performance centres, contrast-recovery studios, professional team facilities, and clinical sports-medicine centres.</p>
+            <ul>
+              <li><strong>Reliable Multi-Bay Scaling:</strong> Connects multiple shower bays via dual-mode Wi-Fi pairing & concealed RS-485 bus for smooth peak-hour throughput.</li>
+              <li><strong>Eliminate Plunge-Tub Labour:</strong> Fresh running chilled water removes daily draining, chemical balancing, filter scrubbing, and shared-water hygiene liability.</li>
+              <li><strong>Protected Authority &amp; Member Privacy:</strong> Authorised Device Admins manage setpoints from the FrostFlow App while local configuration stays locked against casual tampering; individual biometric data remains strictly private to each user.</li>
+            </ul>
+            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-Many%20Multi-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:N Setup</a>
+          </div>
+        </article>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">

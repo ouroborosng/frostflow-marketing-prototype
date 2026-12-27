@@ -1,0 +1,71 @@
+/* Thermal Biosync: anchor index and linked, data-first panels. */
+.thermal { --line: 1px solid var(--border-subtle); --gutter: clamp(18px, 2.2vw, 32px); }
+.thermal .dashboard, .thermal .network-layout { padding-block: clamp(40px, 5vw, 80px); }
+.thermal .dashboard, .thermal .notice-desk {
+  display: grid; grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.65fr); gap: 5%; align-items: start;
+}
+.thermal .dashboard-lead .display-h1 { font-size: clamp(2rem, 3.05vw, 3rem); text-wrap: balance; }
+.thermal .dashboard-lead .eyebrow, .thermal .card-num, .thermal .section-index a {
+  font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; letter-spacing: 0.05em;
+}
+.thermal .intro .lead-copy { font-size: 1rem; line-height: 1.7; }
+.thermal .section-index { margin-top: 28px; border-top: var(--line); counter-reset: links; }
+.thermal .section-index a {
+  display: flex; align-items: center; padding: 13px 4px; gap: 14px; border-bottom: var(--line); color: var(--text-primary);
+  font-size: 0.86rem; text-decoration: none; counter-increment: links;
+}
+.thermal .section-index a::before { content: counter(links, decimal-leading-zero); color: var(--accent-primary); }
+.thermal .section-index a span { margin-left: auto; color: var(--accent-primary); font-size: 1.25rem; line-height: 1; }
+.thermal .section-index a:is(:hover,:focus-visible) { background: var(--bg-card-solid); color: var(--accent-primary); }
+.thermal .network-layout .dashboard-lead { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 7%; align-items: center; }
+.thermal .network-layout .section-index { margin: 0; }
+.thermal .network-layout .network { margin: 42px 0; }
+.thermal .network-layout .network > .card, .thermal .notice-copy {
+  border-color: rgba(255,208,122,0.4); background: linear-gradient(120deg, #162834, #11222d); box-shadow: inset 0 3px #FFD07A;
+}
+.thermal .network-layout .setups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--gutter); margin-top: 48px; }
+.thermal .data-stack { display: grid; min-width: 0; grid-template-columns: minmax(0, 1fr); gap: 44px; }
+.thermal .section-h2 { font-size: clamp(1.45rem, 2.3vw, 2.1rem); }
+.thermal .section-header { margin-bottom: 22px; }
+.thermal .data-table th, .thermal .data-table td { font-variant-numeric: tabular-nums; }
+.thermal .data-stack .grid-2, .thermal .data-stack .grid-3 { grid-template-columns: minmax(0,1fr); gap: 14px; }
+.thermal .components { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.thermal .module { padding: 16px; }
+.thermal .module:last-child { grid-column: 1 / -1; display: grid; align-items: center; grid-template-columns: 2fr 3fr; gap: 22px; }
+.thermal .visual .btn { width: 100%; padding-inline: 8px; font-size: 0.73rem; }
+.thermal .faq-list { gap: 8px; }
+.thermal .faq-item[open] { background: var(--bg-card-solid); border-color: var(--accent-primary); }
+.thermal .faq-item[open] summary { color: var(--accent-primary); }
+.thermal .checklist .section-h2 { margin-bottom: 22px; }
+.thermal :is(.checklist, .app-pair) .card { border-left: 3px solid var(--accent-primary); }
+.thermal .recovery .media-box img { height: clamp(140px, 18vw, 235px); }
+.thermal .recovery .grid-2 > div:last-child { display: flex; flex-direction: column; }
+.thermal .recovery .grid-2 .card { order: -1; margin-bottom: 24px; }
+.thermal .recovery .grid-2 .media-box { order: 1; }
+.thermal .values .media-box { margin-bottom: 16px; }
+.thermal .gallery .grid-5 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.thermal .gallery .pillar-photo-card:last-child { grid-column: 1 / -1; }
+.thermal .notice-copy { padding: clamp(20px, 4vw, 44px); border-radius: 16px; }
+.thermal .notice-side a { color: var(--accent-primary); text-underline-offset: 4px; }
+.thermal .notice-title h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
+.thermal.index :is(#device-highlights, #brand-core) .container { display: grid; grid-template-columns: 0.8fr 1.4fr; gap: 0 5%; align-items: start; }
+.thermal.index :is(#device-highlights, #brand-core) .grid-3 { grid-column: 2; grid-row: 1 / 3; grid-template-columns: 1fr; gap: 12px; }
+.thermal.index :is(#device-highlights, #brand-core) .card { border-left: 3px solid var(--accent-primary); }
+@media (min-width: 1081px) and (min-height: 840px) {
+  .thermal:not(.why-cold) .dashboard .dashboard-lead { position: sticky; top: 112px; }
+}
+@media (min-width: 961px) and (max-width: 1160px) {
+  .thermal .data-table tbody th { width: 185px; }
+}
+@media (max-width: 960px) {
+  .thermal .dashboard, .thermal .network-layout .dashboard-lead, .thermal .notice-desk,
+  .thermal.index :is(#device-highlights, #brand-core) .container { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .thermal .section-index { display: flex; gap: 8px; flex-wrap: wrap; border: 0; }
+  .thermal .section-index a { padding: 12px; gap: 8px; border: var(--line); border-radius: 8px; }
+  .thermal .section-index a::before { content: none; }
+  .thermal.index :is(#device-highlights, #brand-core) .grid-3 { grid-column: auto; grid-row: auto; }
+}
+@media (max-width: 720px) {
+  .thermal .components, .thermal .module:last-child, .thermal .network-layout .setups, .thermal .gallery .grid-5 { grid-template-columns: minmax(0, 1fr); }
+  .thermal .section-index a { font-size: 0.8rem; }
+}

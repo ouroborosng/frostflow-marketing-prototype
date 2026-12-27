@@ -7,6 +7,7 @@
   <meta name="description" content="Full technical specifications for the FrostFlow Device: 190-litre R-410A chilled reservoir, 4.3-inch flush touchscreen panel, decoupled real-time safety MCU with motorised 3-way cutoff valve, and Device Admin App control." />
   <link rel="icon" type="image/png" href="./assets/logo-mark-white.png" />
   <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/layout.css" />
 </head>
 <body class="theme-thermal">
   <header class="site-header">
@@ -25,98 +26,107 @@
     </div>
   </header>
 
-  <main>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="section-header">
+  <main class="thermal device">
+    <div class="container dashboard">
+      <div class="dashboard-lead">
+        <div class="intro">
           <div class="eyebrow">03 · FROSTFLOW DEVICE &amp; HARDWARE ENGINEERING</div>
-          <h1 class="display-h1" style="font-size:clamp(2rem,3.6vw,3.2rem);">ENGINEERED TO HOLD THE LINE—ONLINE OR OFFLINE.</h1>
+          <h1 class="display-h1">ENGINEERED TO HOLD THE LINE—ONLINE OR OFFLINE.</h1>
           <p class="lead-copy">Built specifically for damp bathroom environments, the FrostFlow Device separates real-time hardware safety control from cloud connectivity—ensuring dependable ~3°C performance even if local Wi-Fi drops.</p>
         </div>
-
-        <div class="grid-3">
-          <div class="card">
-            <div class="media-box schematic-box"><img class="schematic-img" src="./assets/core-190l-schematic.svg" alt="190-Litre R-410A Pre-Chilled Thermal Core Schematic" /></div>
-            <a class="btn btn-sm btn-outline" href="./assets/core-190l-schematic.svg">Open thermal core schematic</a>
-            <span class="card-num">01 · 190-LITRE THERMAL CORE</span>
-            <h3>High-Capacity R-410A Chilling</h3>
-            <p>A closed-loop R-410A refrigeration cycle coordinates the compressor, condenser fan, circulation pump, and electronic expansion valve (EEV) to pre-chill up to 190 litres of water down to ~3.0°C–5.0°C.</p>
-          </div>
-
-          <div class="card">
-            <div class="media-box schematic-box"><img class="schematic-img" src="./assets/safety-shield-schematic.svg" alt="Decoupled Real-Time Control MCU and Motorised 3-Way Safety Cutoff Valve Schematic" /></div>
-            <a class="btn btn-sm btn-outline" href="./assets/safety-shield-schematic.svg">Open safety schematic</a>
-            <span class="card-num">02 · DUAL-CORE SAFETY SHIELD</span>
-            <h3>Standalone MCU &amp; 3-Way Cutoff Valve</h3>
-            <p>A dedicated real-time microcontroller (MCU) governs temperature loops, pressure sensors, watchdog timers, and maximum session limits—physically actuating a motorised 3-way valve to stop cold flow at safety thresholds regardless of internet or subscription status.</p>
-          </div>
-
-          <div class="card">
-            <div class="media-box"><img src="./assets/panel-detail.jpg" alt="1 cm ultra-slim flush 4.3-inch full-colour touchscreen HMI" style="height:230px; width:100%; object-fit:cover;" /></div>
-            <span class="card-num">03 · 1 CM FLUSH WALL CONTROL</span>
-            <h3>4.3" TOUCH PANEL</h3>
-            <p>Protruding only 1 cm from the finished tile with all cables routed inside concealed wall conduit, the 4.3-inch full-colour touchscreen HMI displays live tank temperature, CHILLING / STANDBY status, setpoint controls, and session timers.</p>
-          </div>
-        </div>
+        <nav class="section-index" aria-label="On this page">
+          <a href="./device.html#specs">Specifications <span aria-hidden="true">↓</span></a>
+          <a href="./device.html#components">Hardware <span aria-hidden="true">↓</span></a>
+          <a href="./device.html#app">App controls <span aria-hidden="true">↓</span></a>
+        </nav>
       </div>
-    </section>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="grid-2">
-          <div class="card">
-            <span class="card-num">INCLUDED WITH EVERY DEVICE · ZERO SUBSCRIPTION REQUIRED</span>
-            <h3>FrostFlow App — Device Admin Control</h3>
-            <p>Every authorised <strong>Device Admin</strong> (homeowner or facility manager) receives remote operational control over their FrostFlow Device via the FrostFlow App:</p>
-            <ul>
-              <li>View live water temperature, configured target temperature, and Device state at a glance.</li>
-              <li>Adjust target cold-water setpoints within approved FrostFlow safety boundaries.</li>
-              <li>Switch between <strong>Active Mode</strong> (automatic target-temperature maintenance) and <strong>Inactive Mode</strong> (energy-saving standby during off-hours).</li>
-              <li>Trigger authorised Device Admin water-output checks (cleanly separated from recorded user therapy sessions).</li>
-            </ul>
+      <div class="data-stack">
+        <section class="spec" id="specs">
+          <div class="section-header">
+            <div class="eyebrow">TECHNICAL DATA SHEET</div>
+            <h2 class="section-h2">FROSTFLOW DEVICE SPECIFICATIONS.</h2>
           </div>
-
-          <div class="card">
-            <span class="card-num">OPTIONAL APP MEMBERSHIP &amp; EVOLVING FIRMWARE</span>
-            <h3>Personal Recovery Context &amp; Safety-Gated OTA</h3>
-            <p>Turn daily cold exposure into measurable physiological proof while keeping your hardware up to date:</p>
-            <ul>
-              <li><strong>Wearable Bio-Sync:</strong> Correlate session duration and temperature against Apple Health, Google Health Connect, Fitbit, and Garmin metrics (HR drop, HRV, resting HR, and sleep trends).</li>
-              <li><strong>Offline Store-and-Forward:</strong> Sessions completed during Wi-Fi outages are buffered locally on the Device and automatically synchronised once connectivity returns.</li>
-              <li><strong>Controlled OTA Updates:</strong> Over-The-Air firmware improvements execute strictly when the Device is idle and confirmed in an approved safe state.</li>
-            </ul>
+          <div class="table-wrap">
+            <table class="data-table">
+              <tbody>
+                <tr><th>Reservoir Capacity</th><td>Up to 190 litres (190 L) insulated pre-chilled water tank</td></tr>
+                <tr><th>Target Water Temperature</th><td>Down to ~3.0°C (typical operating setpoint 3.0°C – 5.0°C, configurable by Device Admin within safety limits)</td></tr>
+                <tr><th>Refrigeration System</th><td>Closed-loop R-410A cycle with modulated compressor, condenser fan, circulation pump, and electronic expansion valve (EEV)</td></tr>
+                <tr><th>Shower Zone Interface</th><td>1 cm ultra-slim flush-mounted 4.3-inch full-colour waterproof touchscreen HMI (live temperature, CHILLING/STANDBY state, countdown timer, concealed internal wall wiring)</td></tr>
+                <tr><th>Zone-to-Device Comms</th><td>Dual-mode Wi-Fi wireless pairing and industrial RS-485 concealed wired bus (supports 1:1 Single-Zone and 1:N Multi-Zone topologies)</td></tr>
+                <tr><th>Control &amp; Safety Architecture</th><td>Two-tier architecture (dedicated real-time control MCU + auxiliary cloud IoT module), hardware watchdog, motorised 3-way safety cutoff valve, fail-safe power-loss defaults</td></tr>
+                <tr><th>Spatial Topologies</th><td>1:1 Single-Zone Setup and 1:N Multi-Zone Setup</td></tr>
+                <tr><th>Electrical &amp; Enclosure Rating</th><td>230V AC, 50Hz standard mains supply on a dedicated RCD-protected circuit (AS/NZS compliant design); IP55-rated electronics enclosure for damp/splash zones</td></tr>
+              </tbody>
+            </table>
           </div>
-        </div>
-      </div>
-    </section>
+          <div style="margin-top:28px; display:flex; gap:14px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Technical%20Specs%5D%20Specification%20%26%20Pricing%20Enquiry">Email to Request Spec Sheet</a>
+            <a class="btn btn-outline" href="./support.html">Installation Readiness &amp; FAQ →</a>
+          </div>
+        </section>
+        <section class="components" id="components">
+          <article class="card module">
+            <div class="visual">
+              <div class="media-box schematic-box"><img class="schematic-img" src="./assets/core-190l-schematic.svg" alt="190-Litre R-410A Pre-Chilled Thermal Core Schematic" /></div>
+              <a class="btn btn-sm btn-outline" href="./assets/core-190l-schematic.svg">Open thermal core schematic</a>
+            </div>
+            <div class="description">
+              <span class="card-num">01 · 190-LITRE THERMAL CORE</span>
+              <h3>High-Capacity R-410A Chilling</h3>
+              <p>A closed-loop R-410A refrigeration cycle coordinates the compressor, condenser fan, circulation pump, and electronic expansion valve (EEV) to pre-chill up to 190 litres of water down to ~3.0°C–5.0°C.</p>
+            </div>
+          </article>
+          <article class="card module">
+            <div class="visual">
+              <div class="media-box schematic-box"><img class="schematic-img" src="./assets/safety-shield-schematic.svg" alt="Decoupled Real-Time Control MCU and Motorised 3-Way Safety Cutoff Valve Schematic" /></div>
+              <a class="btn btn-sm btn-outline" href="./assets/safety-shield-schematic.svg">Open safety schematic</a>
+            </div>
+            <div class="description">
+              <span class="card-num">02 · DUAL-CORE SAFETY SHIELD</span>
+              <h3>Standalone MCU &amp; 3-Way Cutoff Valve</h3>
+              <p>A dedicated real-time microcontroller (MCU) governs temperature loops, pressure sensors, watchdog timers, and maximum session limits—physically actuating a motorised 3-way valve to stop cold flow at safety thresholds regardless of internet or subscription status.</p>
+            </div>
+          </article>
+          <article class="card module">
+            <div class="visual">
+              <div class="media-box"><img src="./assets/panel-detail.jpg" alt="1 cm ultra-slim flush 4.3-inch full-colour touchscreen HMI" style="height:230px; width:100%; object-fit:cover;" /></div>
+            </div>
+            <div class="description">
+              <span class="card-num">03 · 1 CM FLUSH WALL CONTROL</span>
+              <h3>4.3" TOUCH PANEL</h3>
+              <p>Protruding only 1 cm from the finished tile with all cables routed inside concealed wall conduit, the 4.3-inch full-colour touchscreen HMI displays live tank temperature, CHILLING / STANDBY status, setpoint controls, and session timers.</p>
+            </div>
+          </article>
+        </section>
+        <section class="app-pair" id="app">
+          <div class="grid-2">
+            <div class="card">
+              <span class="card-num">INCLUDED WITH EVERY DEVICE · ZERO SUBSCRIPTION REQUIRED</span>
+              <h3>FrostFlow App — Device Admin Control</h3>
+              <p>Every authorised <strong>Device Admin</strong> (homeowner or facility manager) receives remote operational control over their FrostFlow Device via the FrostFlow App:</p>
+              <ul>
+                <li>View live water temperature, configured target temperature, and Device state at a glance.</li>
+                <li>Adjust target cold-water setpoints within approved FrostFlow safety boundaries.</li>
+                <li>Switch between <strong>Active Mode</strong> (automatic target-temperature maintenance) and <strong>Inactive Mode</strong> (energy-saving standby during off-hours).</li>
+                <li>Trigger authorised Device Admin water-output checks (cleanly separated from recorded user therapy sessions).</li>
+              </ul>
+            </div>
 
-    <section class="section-block" style="border-bottom:none;">
-      <div class="container">
-        <div class="section-header">
-          <div class="eyebrow">TECHNICAL DATA SHEET</div>
-          <h2 class="section-h2">FROSTFLOW DEVICE SPECIFICATIONS.</h2>
-        </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <tbody>
-              <tr><th>Reservoir Capacity</th><td>Up to 190 litres (190 L) insulated pre-chilled water tank</td></tr>
-              <tr><th>Target Water Temperature</th><td>Down to ~3.0°C (typical operating setpoint 3.0°C – 5.0°C, configurable by Device Admin within safety limits)</td></tr>
-              <tr><th>Refrigeration System</th><td>Closed-loop R-410A cycle with modulated compressor, condenser fan, circulation pump, and electronic expansion valve (EEV)</td></tr>
-              <tr><th>Shower Zone Interface</th><td>1 cm ultra-slim flush-mounted 4.3-inch full-colour waterproof touchscreen HMI (live temperature, CHILLING/STANDBY state, countdown timer, concealed internal wall wiring)</td></tr>
-              <tr><th>Zone-to-Device Comms</th><td>Dual-mode Wi-Fi wireless pairing and industrial RS-485 concealed wired bus (supports 1:1 Single-Zone and 1:N Multi-Zone topologies)</td></tr>
-              <tr><th>Control &amp; Safety Architecture</th><td>Two-tier architecture (dedicated real-time control MCU + auxiliary cloud IoT module), hardware watchdog, motorised 3-way safety cutoff valve, fail-safe power-loss defaults</td></tr>
-              <tr><th>Spatial Topologies</th><td>1:1 Single-Zone Setup and 1:N Multi-Zone Setup</td></tr>
-              <tr><th>Electrical &amp; Enclosure Rating</th><td>230V AC, 50Hz standard mains supply on a dedicated RCD-protected circuit (AS/NZS compliant design); IP55-rated electronics enclosure for damp/splash zones</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div style="margin-top:28px; display:flex; gap:14px; flex-wrap:wrap;">
-          <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Technical%20Specs%5D%20Specification%20%26%20Pricing%20Enquiry">Email to Request Spec Sheet</a>
-          <a class="btn btn-outline" href="./support.html">Installation Readiness &amp; FAQ →</a>
-        </div>
+            <div class="card">
+              <span class="card-num">OPTIONAL APP MEMBERSHIP &amp; EVOLVING FIRMWARE</span>
+              <h3>Personal Recovery Context &amp; Safety-Gated OTA</h3>
+              <p>Turn daily cold exposure into measurable physiological proof while keeping your hardware up to date:</p>
+              <ul>
+                <li><strong>Wearable Bio-Sync:</strong> Correlate session duration and temperature against Apple Health, Google Health Connect, Fitbit, and Garmin metrics (HR drop, HRV, resting HR, and sleep trends).</li>
+                <li><strong>Offline Store-and-Forward:</strong> Sessions completed during Wi-Fi outages are buffered locally on the Device and automatically synchronised once connectivity returns.</li>
+                <li><strong>Controlled OTA Updates:</strong> Over-The-Air firmware improvements execute strictly when the Device is idle and confirmed in an approved safe state.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">

@@ -7,6 +7,7 @@
   <meta name="description" content="Pre-installation checklist, 230V AC RCD-protected electrical requirements, offline local commissioning, and FAQ for the FrostFlow Device. Email service@frost-flows.com for site assessments and spec sheets." />
   <link rel="icon" type="image/png" href="./assets/logo-mark-white.png" />
   <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/layout.css" />
 </head>
 <body class="theme-thermal">
   <header class="site-header">
@@ -25,82 +26,84 @@
     </div>
   </header>
 
-  <main>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="section-header">
+  <main class="thermal support">
+    <div class="container dashboard">
+      <div class="dashboard-lead">
+        <div class="intro">
           <div class="eyebrow">04 · INSTALLATION &amp; SUPPORT</div>
-          <h1 class="display-h1" style="font-size:clamp(2rem,3.6vw,3.2rem);">PREPARE YOUR SPACE FOR THE COLD.</h1>
+          <h1 class="display-h1">PREPARE YOUR SPACE FOR THE COLD.</h1>
           <p class="lead-copy">Every FrostFlow Device is engineered for straightforward real-world installation and local recovery—allowing authorised installers to commission and test the unit on-site even before building Wi-Fi is active.</p>
         </div>
-
-        <div class="grid-3">
-          <div class="card">
-            <span class="card-num">CHECKLIST 01 · FOOTPRINT &amp; CONDUIT</span>
-            <h3>Footprint, Plumbing & Concealed RS-485 Conduit</h3>
-            <p>Allow dedicated ventilation clearance for the 190-litre FrostFlow Device, insulated chilled-water piping, and a concealed internal wall conduit carrying shielded twisted-pair RS-485 cabling to each 1 cm flush push-button wall box.</p>
-          </div>
-          <div class="card">
-            <span class="card-num">CHECKLIST 02 · ELECTRICAL &amp; DRAINAGE</span>
-            <h3>230V AC RCD-Protected Supply</h3>
-            <p>Requires a standard 230V AC, 50Hz mains feed on a dedicated RCD-protected circuit in accordance with local wet-area electrical standards, paired with standard shower floor drainage.</p>
-          </div>
-          <div class="card">
-            <span class="card-num">CHECKLIST 03 · OFFLINE COMMISSIONING</span>
-            <h3>Standalone Local Setup &amp; Recovery</h3>
-            <p>Authorised installers can configure baseline operational parameters, verify sensor states, and run water-output checks locally at the Device without relying on mobile reception or internet access.</p>
-          </div>
-        </div>
+        <nav class="section-index" aria-label="On this page">
+          <a href="./support.html#faq">FAQ <span aria-hidden="true">↓</span></a>
+          <a href="./support.html#installation">Installation <span aria-hidden="true">↓</span></a>
+          <a href="./support.html#contact">Enquiries <span aria-hidden="true">↓</span></a>
+        </nav>
       </div>
-    </section>
-
-    <section class="section-block">
-      <div class="container">
-        <div class="section-header">
-          <div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
-          <h2 class="section-h2">SAFETY, CONNECTIVITY &amp; PRIVACY FAQ.</h2>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Q1: Do I need to bring my smartphone into the shower to start a cold session?</summary>
-            <p>No. You can start and stop your cold shower directly from the 1 cm flush wall interface without a phone nearby. If you wish to link the session to your personal FrostFlow App account for wearable health correlation, simply bind your session beforehand via the shower bay QR code in the FrostFlow App.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Q2: Why does the shower interface use a hardwired RS-485 connection instead of Wi-Fi?</summary>
-            <p>Wet bathroom environments, dense porcelain tile, and steel-reinforced concrete walls degrade wireless signals. Hardwired industrial RS-485 cabling inside concealed wall conduit ensures zero-latency, deterministic water ON/OFF command delivery every time you press the button (while the FrostFlow Device itself still synchronises to the cloud when online).</p>
-          </details>
-          <details class="faq-item">
-            <summary>Q3: What happens if my home or facility Wi-Fi drops out?</summary>
-            <p>Your FrostFlow Device continues chilling water and enforcing all safety limits normally. Core refrigeration and the motorised 3-way safety cutoff valve run on an independent real-time microcontroller (MCU). Offline session records are buffered locally on the Device and uploaded automatically once Wi-Fi reconnects.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Q4: Is a paid subscription required for a Device Admin to control water temperature?</summary>
-            <p>No. Authorised Device Admin controls—including viewing live water temperature, setting target temperature, and toggling Active or Inactive operating modes in the FrostFlow App—are included with the FrostFlow Device at no subscription cost. Optional paid membership applies only to personal wearable health correlation insights, and safety/stop functions are never restricted by billing status.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Q5: If I use a FrostFlow Device at a gym or clinic, can the facility see my heart rate or sleep metrics?</summary>
-            <p>Never. FrostFlow enforces strict privacy isolation between personal users and facilities. Your wearable health metrics and personal recovery insights are visible exclusively inside your private FrostFlow App account and are never exposed to any gym, clinic, or Device Admin.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" style="border-bottom:none;">
-      <div class="container">
-        <div class="cta-banner">
-          <div style="max-width:660px;">
-            <div class="eyebrow">DIRECT ENGINEERING &amp; COMMERCIAL ENQUIRIES</div>
-            <h2 class="section-h2" style="margin-bottom:8px;">SPEAK WITH THE FROSTFLOW TEAM.</h2>
-            <p style="color:var(--text-secondary);">Planning a 1:1 Single-Zone bathroom integration or a 1:N Multi-Zone athletic or clinical recovery bay? Email us directly for pre-installation checklists and reservation details.</p>
+      <div class="data-stack">
+        <section class="answers" id="faq">
+          <div class="section-header">
+            <div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+            <h2 class="section-h2">SAFETY, CONNECTIVITY &amp; PRIVACY FAQ.</h2>
           </div>
-          <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Support%20%26%20Enquiry%5D%20Project%20Consultation">Email service@frost-flows.com</a>
-            <a class="btn btn-outline" href="./spaces.html">Review 1:1 &amp; 1:N Setups</a>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Q1: Do I need to bring my smartphone into the shower to start a cold session?</summary>
+              <p>No. You can start and stop your cold shower directly from the 1 cm flush wall interface without a phone nearby. If you wish to link the session to your personal FrostFlow App account for wearable health correlation, simply bind your session beforehand via the shower bay QR code in the FrostFlow App.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Q2: Why does the shower interface use a hardwired RS-485 connection instead of Wi-Fi?</summary>
+              <p>Wet bathroom environments, dense porcelain tile, and steel-reinforced concrete walls degrade wireless signals. Hardwired industrial RS-485 cabling inside concealed wall conduit ensures zero-latency, deterministic water ON/OFF command delivery every time you press the button (while the FrostFlow Device itself still synchronises to the cloud when online).</p>
+            </details>
+            <details class="faq-item">
+              <summary>Q3: What happens if my home or facility Wi-Fi drops out?</summary>
+              <p>Your FrostFlow Device continues chilling water and enforcing all safety limits normally. Core refrigeration and the motorised 3-way safety cutoff valve run on an independent real-time microcontroller (MCU). Offline session records are buffered locally on the Device and uploaded automatically once Wi-Fi reconnects.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Q4: Is a paid subscription required for a Device Admin to control water temperature?</summary>
+              <p>No. Authorised Device Admin controls—including viewing live water temperature, setting target temperature, and toggling Active or Inactive operating modes in the FrostFlow App—are included with the FrostFlow Device at no subscription cost. Optional paid membership applies only to personal wearable health correlation insights, and safety/stop functions are never restricted by billing status.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Q5: If I use a FrostFlow Device at a gym or clinic, can the facility see my heart rate or sleep metrics?</summary>
+              <p>Never. FrostFlow enforces strict privacy isolation between personal users and facilities. Your wearable health metrics and personal recovery insights are visible exclusively inside your private FrostFlow App account and are never exposed to any gym, clinic, or Device Admin.</p>
+            </details>
           </div>
-        </div>
+        </section>
+        <section class="checklist" id="installation">
+          <h2 class="section-h2">Installation checklist</h2>
+          <div class="grid-3">
+            <div class="card">
+              <span class="card-num">CHECKLIST 01 · FOOTPRINT &amp; CONDUIT</span>
+              <h3>Footprint, Plumbing & Concealed RS-485 Conduit</h3>
+              <p>Allow dedicated ventilation clearance for the 190-litre FrostFlow Device, insulated chilled-water piping, and a concealed internal wall conduit carrying shielded twisted-pair RS-485 cabling to each 1 cm flush push-button wall box.</p>
+            </div>
+            <div class="card">
+              <span class="card-num">CHECKLIST 02 · ELECTRICAL &amp; DRAINAGE</span>
+              <h3>230V AC RCD-Protected Supply</h3>
+              <p>Requires a standard 230V AC, 50Hz mains feed on a dedicated RCD-protected circuit in accordance with local wet-area electrical standards, paired with standard shower floor drainage.</p>
+            </div>
+            <div class="card">
+              <span class="card-num">CHECKLIST 03 · OFFLINE COMMISSIONING</span>
+              <h3>Standalone Local Setup &amp; Recovery</h3>
+              <p>Authorised installers can configure baseline operational parameters, verify sensor states, and run water-output checks locally at the Device without relying on mobile reception or internet access.</p>
+            </div>
+          </div>
+        </section>
+        <section class="contact" id="contact">
+          <div class="cta-banner">
+            <div style="max-width:660px;">
+              <div class="eyebrow">DIRECT ENGINEERING &amp; COMMERCIAL ENQUIRIES</div>
+              <h2 class="section-h2" style="margin-bottom:8px;">SPEAK WITH THE FROSTFLOW TEAM.</h2>
+              <p style="color:var(--text-secondary);">Planning a 1:1 Single-Zone bathroom integration or a 1:N Multi-Zone athletic or clinical recovery bay? Email us directly for pre-installation checklists and reservation details.</p>
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Support%20%26%20Enquiry%5D%20Project%20Consultation">Email service@frost-flows.com</a>
+              <a class="btn btn-outline" href="./spaces.html">Review 1:1 &amp; 1:N Setups</a>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">

@@ -1,37 +1,48 @@
-# FrostFlow Design Review｜設計審閱與決策紀錄
+# FrostFlow Design Review and Decision Log
 
-**狀態：待設計審閱（0 / 56 頁核准）** · [八站總覽](https://ouroborosng.github.io/frostflow-marketing-prototype/) · [逐頁審閱](#pages) · [意見追蹤](#feedback) · [決策紀錄](#decision)
+**Status: Awaiting design review (0 of 56 pages approved)** · [Overview of all eight sites](https://ouroborosng.github.io/frostflow-marketing-prototype/) · [Page-by-page review](#pages) · [Feedback tracker](#feedback) · [Decision log](#decision)
 
-本輪要決定：正式站採用哪種視覺風格、如何呈現原計劃規格與當前實作規格，以及哪些頁面或元件需要調整。產品規格、品牌承諾與圖片授權已由專案方確認，本輪只審閱呈現方式。
+This round will determine which visual style to use for the production site, how to present the Originally Planned Specification and Current Implementation Specification, and which pages or components need changes. The project team has confirmed the product specifications, brand commitments and image licensing. This round reviews presentation only.
 
-**規格版本用語：** 原計劃規格（Originally Planned Specification）對應現有 Touch Panel 原型；當前實作規格（Current Implementation Specification）對應現有 Button Panel 原型。面板形式與 RS‑485 僅用於硬體說明，不作為版本名稱；既有網址不變。
+**Specification terminology:** The Originally Planned Specification corresponds to the existing Touch Panel prototype. The Current Implementation Specification corresponds to the existing Button Panel prototype. Use panel types and RS‑485 only when describing hardware, not as specification names. Existing URLs remain unchanged.
 
-## 先確認審閱版本
+## Confirm the version under review
 
-| 輪次 | 審閱版本（commit SHA 或本機快照） | 審閱人 | 決策人 | 日期 |
+| Round | Version under review (commit SHA or local snapshot) | Reviewer | Decision-maker | Date |
 | --- | --- | --- | --- | --- |
-| R1 | 待填 | 待填 | 待填 | 待填 |
+| R1 | To be filled in | To be filled in | To be filled in | To be filled in |
 
-**下方連結指向 GitHub Pages 最新部署，不會鎖定版本。** 審閱前請從 [GitHub Pages 部署紀錄](https://github.com/ouroborosng/frostflow-marketing-prototype/actions/workflows/deploy-gh-pages.yml) 確認最近一次成功部署的 commit SHA，並填入上表，勿混用本機與線上結果。要查看本機版，請在專案根目錄執行 `npm run build:gh-pages`、`npx serve dist`，再開啟終端顯示的網址。也可直接開啟 `apps/portal-index.html`。
+**The links below point to the latest GitHub Pages deployment, not a fixed version.** Before reviewing, check the commit SHA of the most recent successful deployment in the [GitHub Pages deployment history](https://github.com/ouroborosng/frostflow-marketing-prototype/actions/workflows/deploy-gh-pages.yml) and record it in the table above. Do not mix local and deployed results. For a local review, run `npm run build:gh-pages` and then `npx serve dist` from the project root. Open the URL shown in the terminal. You can also open `apps/portal-index.html` directly.
 
-1. 先固定同一個規格版本，比較四個首頁，避免把硬體偏好誤當成風格偏好。
-2. 再固定同一種風格，對照原計劃規格與當前實作規格的圖片、規格與操作說明。至少各看一次手機直向、橫向和桌面版。
-3. 在逐頁表更新狀態。需修改的項目請填意見編號；同一問題若跨站出現，記一筆並列出適用範圍即可。
+1. Compare the four homepages using the same specification so you do not mistake a hardware preference for a style preference.
+2. Then hold the visual style constant and compare the imagery, specifications and operating instructions for the Originally Planned Specification and Current Implementation Specification. Check each at least once in mobile portrait, mobile landscape and desktop views.
+3. Update the status in the page-by-page review tables. Add a feedback ID for each item that needs changes. If an issue affects multiple sites, record it once and list where it applies.
 
-## 四種風格如何取捨
+## Comparing the four visual styles
 
-| 視覺風格 | 首頁主要呈現 | 審閱時請確認 |
+| Visual style | Main homepage features | Questions for reviewers |
 | --- | --- | --- |
-| Gunmetal Athletic | 深色背景、黃色標題與面板近照 | 不讀內文能否分辨兩種面板？桌面文案與面板是否各自清楚？ |
-| Arctic Architectural | 淺色分欄、淋浴空間與建築整合 | 能否理解設備如何融入空間？手機版是否太晚才看到產品？ |
-| Thermal Biosync | 產品照片、心率與 HRV 示意圖並列 | 第一眼看到的是設備還是數據？示意圖是否容易被誤認為實測結果？ |
-| Cinematic Elements | 瀑布人物攝影、大標題與產品摘要 | 手機裁切是否保留人物？看完首屏能否說出 FrostFlow 提供什麼？ |
+| Gunmetal Athletic | Dark background, yellow heading and panel close-up | Can you tell the panels apart without reading the copy? On desktop, are both the copy and the panel clear? |
+| Arctic Architectural | Light split layout showing the shower space and how it fits into the architecture | Is it clear how the Device fits into the space? Does the product appear too far down the page on mobile? |
+| Thermal Biosync | Product photography alongside illustrative heart rate and HRV charts | What do you notice first: the Device or the data? Could the charts be mistaken for measured results? |
+| Cinematic Elements | Photo of a person at a waterfall, prominent heading and product summary | Does the mobile crop keep the person in view? After seeing the first screen, can you explain what FrostFlow offers? |
 
-### 比較評分
+### Comparing inner-page layouts
 
-每欄填 **1–5 分**：1＝妨礙理解或操作，3＝能完成但需要尋找，5＝一眼清楚、操作直覺。`—` 表示尚未評分，不算零分。分數用來定位分歧，不代表核准。請在最後一欄列出具體頁面或意見編號。
+Compare the four visual styles side by side under the same specification, then switch specifications for each site. **Both specification versions of a given style should have the same section order, layout and interactions.** Photos, technical copy and its natural line wrapping may vary by specification. All sites share the same main navigation, footer, email behaviour and mobile card rules.
 
-| 風格 | 品牌識別 | 視覺吸引力 | 產品辨識 | 資訊層級 | 行動體驗 | 詢問引導 | 偏好理由／疑慮 |
+| Visual style | Spaces | Device | Support |
+| --- | --- | --- | --- |
+| Gunmetal Athletic | Large space photo with an angled crop, then a two-column comparison of the setups, followed by the topology | Panel close-up and a left-aligned heading, followed by a series of hardware rows | Numbered installation steps first, with contact details next to the FAQ |
+| Arctic Architectural | Centred introduction, with photos and descriptions of the two spaces alternating sides | Wall installation first, followed by engineering drawings, specifications and App information side by side | FAQ and contact details side by side, with the installation checklist last |
+| Thermal Biosync | In-page index, with the connection topology and comparison table before the setup choices | Index on the left; specifications first on the right, followed by hardware and App information | Index links to the FAQ, installation checklist and contact section |
+| Cinematic Elements | Full-width opening scene, followed by single-zone and multi-zone sections, with the topology last | Panel photography first, then operation and the App, followed by engineering drawings and specifications | Full-width waterfall image first, then contact details, followed by installation instructions and the FAQ |
+
+### Comparison scores
+
+Score each criterion from **1 to 5**: 1 = gets in the way of understanding or using the site; 3 = usable, but you have to look for what you need; 5 = clear at a glance and intuitive to use. `—` means not yet scored and does not count as zero. Scores highlight differences in opinion and do not imply approval. List specific pages or feedback IDs in the final column.
+
+| Visual style | Brand identity | Visual appeal | Product recognition | Information hierarchy | Mobile experience | Path to enquiry | Reasons for preference or concerns |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gunmetal Athletic | — | — | — | — | — | — | — |
 | Arctic Architectural | — | — | — | — | — | — | — |
@@ -39,76 +50,76 @@
 | Cinematic Elements | — | — | — | — | — | — | — |
 
 <a id="pages"></a>
-## 逐頁審閱｜8 站 × 7 頁
+## Page-by-page review: 8 sites × 7 pages
 
-點選狀態即可開啟該頁。編輯時只改連結文字，保留網址，例如 `待審` → `需修改 DR-01` → `待複審 DR-01` → `核准`。若決定不採用某版，標為 `不採用` 並在決策紀錄註明原因，不計入核准數。
+Select a status to open its page. When updating a status, change only the link text and keep the URL: `Awaiting review` → `Changes required DR-01` → `Awaiting re-review DR-01` → `Approved`. If a version is not selected, mark it `Not selected` and record the reason in the decision log. Do not count it towards the approval total.
 
-| 風格 | 規格版本 | Home | Why Cold | Spaces | Device | Support |
+| Visual style | Specification | Home | Why Cold | Spaces | Device | Support |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gunmetal Athletic | 原計劃規格 | [待審][gt-h] | [待審][gt-w] | [待審][gt-s] | [待審][gt-d] | [待審][gt-q] |
-| Gunmetal Athletic | 當前實作規格 | [待審][gb-h] | [待審][gb-w] | [待審][gb-s] | [待審][gb-d] | [待審][gb-q] |
-| Arctic Architectural | 原計劃規格 | [待審][at-h] | [待審][at-w] | [待審][at-s] | [待審][at-d] | [待審][at-q] |
-| Arctic Architectural | 當前實作規格 | [待審][ab-h] | [待審][ab-w] | [待審][ab-s] | [待審][ab-d] | [待審][ab-q] |
-| Thermal Biosync | 原計劃規格 | [待審][tt-h] | [待審][tt-w] | [待審][tt-s] | [待審][tt-d] | [待審][tt-q] |
-| Thermal Biosync | 當前實作規格 | [待審][tb-h] | [待審][tb-w] | [待審][tb-s] | [待審][tb-d] | [待審][tb-q] |
-| Cinematic Elements | 原計劃規格 | [待審][ct-h] | [待審][ct-w] | [待審][ct-s] | [待審][ct-d] | [待審][ct-q] |
-| Cinematic Elements | 當前實作規格 | [待審][cb-h] | [待審][cb-w] | [待審][cb-s] | [待審][cb-d] | [待審][cb-q] |
+| Gunmetal Athletic | Originally Planned Specification | [Awaiting review][gt-h] | [Awaiting review][gt-w] | [Awaiting review][gt-s] | [Awaiting review][gt-d] | [Awaiting review][gt-q] |
+| Gunmetal Athletic | Current Implementation Specification | [Awaiting review][gb-h] | [Awaiting review][gb-w] | [Awaiting review][gb-s] | [Awaiting review][gb-d] | [Awaiting review][gb-q] |
+| Arctic Architectural | Originally Planned Specification | [Awaiting review][at-h] | [Awaiting review][at-w] | [Awaiting review][at-s] | [Awaiting review][at-d] | [Awaiting review][at-q] |
+| Arctic Architectural | Current Implementation Specification | [Awaiting review][ab-h] | [Awaiting review][ab-w] | [Awaiting review][ab-s] | [Awaiting review][ab-d] | [Awaiting review][ab-q] |
+| Thermal Biosync | Originally Planned Specification | [Awaiting review][tt-h] | [Awaiting review][tt-w] | [Awaiting review][tt-s] | [Awaiting review][tt-d] | [Awaiting review][tt-q] |
+| Thermal Biosync | Current Implementation Specification | [Awaiting review][tb-h] | [Awaiting review][tb-w] | [Awaiting review][tb-s] | [Awaiting review][tb-d] | [Awaiting review][tb-q] |
+| Cinematic Elements | Originally Planned Specification | [Awaiting review][ct-h] | [Awaiting review][ct-w] | [Awaiting review][ct-s] | [Awaiting review][ct-d] | [Awaiting review][ct-q] |
+| Cinematic Elements | Current Implementation Specification | [Awaiting review][cb-h] | [Awaiting review][cb-w] | [Awaiting review][cb-s] | [Awaiting review][cb-d] | [Awaiting review][cb-q] |
 
-### 頁尾子頁｜Legal & Privacy
+### Footer pages: Legal & Privacy
 
-| 風格 | 規格版本 | Wellness & Non-Medical Disclaimer | Strict Privacy Boundary |
+| Visual style | Specification | Wellness & Non-Medical Disclaimer | Strict Privacy Boundary |
 | --- | --- | --- | --- |
-| Gunmetal Athletic | 原計劃規格 | [待審][gt-l] | [待審][gt-p] |
-| Gunmetal Athletic | 當前實作規格 | [待審][gb-l] | [待審][gb-p] |
-| Arctic Architectural | 原計劃規格 | [待審][at-l] | [待審][at-p] |
-| Arctic Architectural | 當前實作規格 | [待審][ab-l] | [待審][ab-p] |
-| Thermal Biosync | 原計劃規格 | [待審][tt-l] | [待審][tt-p] |
-| Thermal Biosync | 當前實作規格 | [待審][tb-l] | [待審][tb-p] |
-| Cinematic Elements | 原計劃規格 | [待審][ct-l] | [待審][ct-p] |
-| Cinematic Elements | 當前實作規格 | [待審][cb-l] | [待審][cb-p] |
+| Gunmetal Athletic | Originally Planned Specification | [Awaiting review][gt-l] | [Awaiting review][gt-p] |
+| Gunmetal Athletic | Current Implementation Specification | [Awaiting review][gb-l] | [Awaiting review][gb-p] |
+| Arctic Architectural | Originally Planned Specification | [Awaiting review][at-l] | [Awaiting review][at-p] |
+| Arctic Architectural | Current Implementation Specification | [Awaiting review][ab-l] | [Awaiting review][ab-p] |
+| Thermal Biosync | Originally Planned Specification | [Awaiting review][tt-l] | [Awaiting review][tt-p] |
+| Thermal Biosync | Current Implementation Specification | [Awaiting review][tb-l] | [Awaiting review][tb-p] |
+| Cinematic Elements | Originally Planned Specification | [Awaiting review][ct-l] | [Awaiting review][ct-p] |
+| Cinematic Elements | Current Implementation Specification | [Awaiting review][cb-l] | [Awaiting review][cb-p] |
 
-### 每頁看什麼
+### What to check on each page
 
-| 頁面 | 建議審閱任務 |
+| Page | Suggested review task |
 | --- | --- |
-| Home | 看首屏後，說出產品用途、面板類型和下一步。檢查標題是否遮住主體。 |
-| Why Cold | 找出品牌理念與 Recovery Context，確認視覺能區分示意趨勢和實測資料。 |
-| Spaces | 比較 1:1 Single-Zone Setup 與 1:N Multi-Zone Setup；在手機卡片中確認每段比較文字屬於哪個方案。 |
-| Device | 找出面板、容量與安裝規格；開啟兩張工程圖確認標示可讀，並找到索取規格表的郵件入口。 |
-| Support | 找到對應面板的 FAQ、展開答案，再找出如何透過 Email 詢問安裝條件；不必寄出郵件。 |
-| Legal & Privacy | 從 Navigation 後方的頁尾連結分別開啟免責聲明與隱私說明，確認內容分開、返回首頁後仍在同一版本。 |
-| 全站共用 | 核對完整 Logo、標語、導覽順序與頁尾。橫向開啟選單，確認能捲到最後一項並使用 Email CTA。 |
+| Home | After viewing the first screen, state what the product does, which panel it uses and what to do next. Check that the heading does not cover the main subject. |
+| Why Cold | Find the brand philosophy and Recovery Context. Check that the visuals distinguish illustrative trends from measured data. |
+| Spaces | Compare the 1:1 Single-Zone Setup and 1:N Multi-Zone Setup. On mobile, check that each card makes it clear which setup each comparison detail belongs to. |
+| Device | Find the panel, capacity and installation specifications. Open both engineering drawings to check that their labels are legible, and find the email link for requesting the specification sheet. |
+| Support | Find the FAQ for the relevant panel and expand the answers. Then find out how to enquire by email about installation requirements. There is no need to send an email. |
+| Legal & Privacy | Open the disclaimer and privacy statement separately from the footer links after Navigation. Check that the content is separate and that returning to Home keeps you on the same specification version. |
+| Site-wide | Check the full logo, tagline, navigation order and footer. In landscape, open the menu and check that you can scroll to the last item and use the Email CTA. |
 
 <a id="feedback"></a>
-## 意見追蹤
+## Feedback tracker
 
-每項意見記錄「在哪裡、看到了什麼、影響哪個操作、怎樣算改善」。若不同審閱人意見相反，保留兩方理由，交由決策人裁定。
+For each item, record where it occurred, what you observed, which action it affects and what would count as an improvement. If reviewers disagree, record both reasons and let the decision-maker decide.
 
-| 編號 | 輪次／審閱人 | 站點／頁面／視窗尺寸 | 觀察與影響 | 建議與驗收條件 | 負責人 | 狀態／複審版本 |
+| ID | Round / reviewer | Site / page / viewport size | Observation and impact | Recommendation and acceptance criteria | Owner | Status / re-review version |
 | --- | --- | --- | --- | --- | --- | --- |
 | — | — | — | — | — | — | — |
 
-### 技術驗收背景（不代表設計核准）
+### Previous technical checks (not design approval)
 
-上一輪本機 Chrome 檢查涵蓋 41 頁、9 種視窗尺寸。下列調整已實作並通過該輪技術檢查，請審閱人確認實際觀感。
+The previous round of local Chrome checks covered 41 pages and 9 viewport sizes. The changes below were implemented and passed those checks. Reviewers should check how they look and behave in practice.
 
-| 先前問題 | 本輪複審重點 |
+| Previous issue | What to check this round |
 | --- | --- |
-| QA-01 手機表格直排 | 640px 以下為卡片，641px 以上保留表格；核對比較欄標示。 |
-| QA-02／03 選單裁切、頁首過高 | 320px 直向確認單行頁首，568 × 320 橫向確認捲動及 Email CTA。 |
-| QA-04 Cinematic 人物被裁掉 | 在手機和平板確認人物與文字的相對位置。 |
-| QA-05 Gunmetal 文案遮住面板 | 在 1081px、1440px 確認兩款面板與左側文案分離。 |
+| QA-01: Stacked tables on mobile | Cards at 640px and below; tables at 641px and above. Check the comparison labels. |
+| QA-02/03: Clipped menu and overly tall header | At 320px in portrait, check that the header fits on one line. At 568 × 320 in landscape, check scrolling and the Email CTA. |
+| QA-04: Person cropped out in Cinematic Elements | Check the relative positions of the person and text on mobile and tablet. |
+| QA-05: Copy covering the panel in Gunmetal Athletic | At 1081px and 1440px, check that the copy on the left does not overlap either panel. |
 
 <a id="decision"></a>
-## 設計決策紀錄
+## Design decision log
 
-**目前未選定正式站設計。** 決策人應確認採用版本的七頁均已核准，或逐項列明接受的例外。保留先前輪次，變更決策時新增一列。
+**No production site design has been selected.** The decision-maker should confirm that all seven pages of the selected version have been approved or list each accepted exception. Keep previous rounds on record and add a row whenever the decision changes.
 
-| 輪次／版本 | 採用風格與理由 | 規格版本呈現方式 | 保留／淘汰的元素 | 例外或待辦編號 | 決策人／日期 | 結論 |
+| Round / version | Selected style and rationale | How the specifications will be presented | Elements to retain or drop | Exception or action IDs | Decision-maker / date | Outcome |
 | --- | --- | --- | --- | --- | --- | --- |
-| R1／待填 | 待決定 | 待決定 | — | — | — | 待審 |
+| R1 / To be filled in | To be decided | To be decided | — | — | — | Awaiting review |
 
-參考：[站點連結總表](../READMED.md) · [實作指南](../AGENT_IMPLEMENTATION_GUIDE.md) · [產品術語](../GLOSSARY.md)
+References: [Site link directory](../READMED.md) · [Implementation guide](../AGENT_IMPLEMENTATION_GUIDE.md) · [Product terminology](../GLOSSARY.md)
 
 [gt-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/wellness-disclaimer.html
 [gt-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/privacy.html

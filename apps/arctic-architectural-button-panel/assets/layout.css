@@ -1,0 +1,61 @@
+/* Arctic Architectural: centred titles, alternating elevations and plan drawings. */
+.architectural { --space: clamp(42px, 6vw, 94px); --rule: 1px solid var(--border-subtle); }
+.architectural > .container { margin-block: var(--space); }
+.architectural .centred { max-width: 1040px; text-align: center; margin-bottom: clamp(32px, 4vw, 56px); }
+.architectural .centred .display-h1, .architectural .studio-lead .display-h1 {
+  font-size: clamp(2rem, 4.1vw, 3.8rem); font-weight: 800; letter-spacing: -0.035em; text-wrap: balance;
+}
+.architectural .centred .lead-copy { margin: 22px auto 0; max-width: 76ch; }
+.architectural .centred .eyebrow::after { content: ''; width: 24px; height: 2px; background: currentColor; }
+.architectural .centred + .container { margin-top: 0; }
+.architectural :is(.setup,.module), .architectural .studio-lead,
+.architectural.index #space-setups .grid-2 .card {
+  display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); column-gap: 7%;
+  align-items: center; border: 0; padding: 0; background: none; backdrop-filter: none;
+}
+.architectural .setup + .setup, .architectural.index #space-setups .card + .card {
+  margin-top: var(--space); border-top: var(--rule); padding-top: var(--space);
+}
+.architectural .setup:nth-child(even) .visual { grid-column: 2; grid-row: 1; }
+.architectural .setup .visual { align-self: stretch; }
+.architectural .setup .media-box { position: relative; flex: 1; min-height: 320px; border-radius: 0; }
+.architectural .setup .media-box img { position: absolute; inset: 0; height: 100% !important; }
+.architectural .description { gap: 18px; }
+.architectural .description h3 { font-size: clamp(1.45rem, 2.35vw, 2rem); line-height: 1.25; letter-spacing: -0.02em; }
+.architectural .description ul { padding: 0; gap: 0; list-style: none; }
+.architectural .description li { padding: 14px 0; border-top: var(--rule); }
+.architectural .architectural-plan .card { background: var(--bg-secondary); border-radius: 0; }
+.architectural .wall-study { padding-block: 36px; border-block: var(--rule); }
+.architectural .wall-study .media-box { border: 0; border-radius: 0; }
+.architectural .wall-study .media-box img { height: auto !important; aspect-ratio: 4 / 3; }
+.architectural .drawings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5%; }
+.architectural .drawings .module { display: flex; align-items: stretch; gap: 26px; }
+.architectural .drawings .btn { align-self: start; }
+.architectural .spec .section-header, .architectural .comparison .section-header { max-width: 800px; margin-inline: auto; text-align: center; }
+.architectural .enquiry-desk { display: grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap: 7%; align-items: start; }
+.architectural .enquiry-desk .section-h2 { font-size: clamp(1.4rem, 2.2vw, 2rem); }
+.architectural .enquiry-desk .cta-banner { border: 0; border-top: 3px solid var(--accent-primary); border-radius: 0; padding: clamp(20px, 3vw, 38px); }
+.architectural .faq-list { gap: 0; border-top: var(--rule); }
+.architectural .faq-item { background: none; border: none; border-bottom: var(--rule); border-radius: 0; padding: 22px 0; }
+.architectural .faq-item[open] summary { color: var(--accent-primary); }
+.architectural .checklist h2 { margin-bottom: 32px; }
+.architectural :is(.checklist,.principles,.app-pair,#brand-core,#device-highlights) .card {
+  background: transparent; border: 0; border-top: 2px solid var(--accent-primary); border-radius: 0; padding: 24px 0;
+}
+.architectural .notice-letter { max-width: 820px; background: var(--bg-card-solid); border-top: 3px solid var(--accent-primary); padding: clamp(24px, 5vw, 70px); }
+.architectural .notice-title { text-align: center; padding-bottom: 16px; margin-bottom: 32px; border-bottom: var(--rule); }
+.architectural .notice-copy { margin-inline: auto; }
+.architectural.index #space-setups .grid-2 { display: block; }
+.architectural.index #space-setups .card .media-box { grid-column: 1; grid-row: 1 / 5; width: 100%; border-radius: 0; }
+.architectural.index #space-setups .card:nth-child(even) .media-box { grid-column: 2; }
+.architectural.index #space-setups .card .btn { justify-self: start; }
+@media (max-width: 960px) {
+  .architectural .enquiry-desk, .architectural .drawings, .architectural :is(.setup,.module),
+  .architectural .studio-lead, .architectural.index #space-setups .grid-2 .card { grid-template-columns: minmax(0,1fr); gap: 26px; }
+  .architectural .setup:nth-child(even) .visual,
+  .architectural.index #space-setups .grid-2 .card .media-box { grid-column: auto; grid-row: auto; }
+  .architectural .setup .media-box { min-height: 0; flex: auto; aspect-ratio: 16 / 10; }
+  .architectural .studio-lead .media-box img { max-height: 42vh; }
+  .architectural .drawings { gap: 48px; }
+  .architectural .notice-letter { margin-inline: auto; }
+}
