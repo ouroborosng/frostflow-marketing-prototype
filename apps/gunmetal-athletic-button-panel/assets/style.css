@@ -320,16 +320,20 @@ details.faq-item p { margin-top: 12px; padding-top: 12px; border-top: 1px solid 
 body.theme-architectural .cta-banner { background: linear-gradient(135deg, #E7F1FC 0%, #FFFFFF 100%); }
 
 .site-footer { padding: 56px 0 64px; background: var(--bg-secondary); font-size: 0.86rem; color: var(--text-muted); }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px; padding-bottom: 36px; border-bottom: 1px solid var(--border-subtle); }
+.footer-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 36px; border-bottom: 1px solid var(--border-subtle); }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
 .footer-links a { color: var(--text-secondary); text-decoration: none; }
 .footer-links a:hover { color: var(--accent-primary); }
-.disclaimer-box {
-  margin-top: 28px; padding: 18px 20px; border-radius: 12px;
-  border: 1px solid var(--border-subtle); background: rgba(0, 0, 0, 0.1);
-  font-size: 0.79rem; line-height: 1.65;
+.legal-page { max-width: 800px; padding-block: clamp(48px, 8vw, 96px); }
+.legal-page h1 { font-size: clamp(1.85rem, 4vw, 3.25rem); text-wrap: balance; }
+.legal-page p { margin-top: 18px; color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; }
+.legal-page .btn { margin-top: 32px; }
+
+@media (min-width: 720px) and (max-width: 1080px) {
+  .site-footer .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .footer-grid > :first-child { grid-column: 1 / -1; }
+  .footer-links a { overflow-wrap: anywhere; }
 }
-body.theme-architectural .disclaimer-box { background: rgba(255, 255, 255, 0.78); }
 
 .mobile-toggle {
   display: none; background: transparent; border: 1px solid var(--border-subtle);

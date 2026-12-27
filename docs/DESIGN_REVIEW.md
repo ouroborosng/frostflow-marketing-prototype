@@ -1,6 +1,6 @@
 # FrostFlow Design Review｜設計審閱與決策紀錄
 
-**狀態：待設計審閱（0 / 40 頁核准）** · [八站總覽](https://ouroborosng.github.io/frostflow-marketing-prototype/) · [逐頁審閱](#pages) · [意見追蹤](#feedback) · [決策紀錄](#decision)
+**狀態：待設計審閱（0 / 56 頁核准）** · [八站總覽](https://ouroborosng.github.io/frostflow-marketing-prototype/) · [逐頁審閱](#pages) · [意見追蹤](#feedback) · [決策紀錄](#decision)
 
 本輪要決定：正式站採用哪種視覺風格、如何呈現 Touch Panel 與 Button Panel，以及哪些頁面或元件需要調整。產品規格、品牌承諾與圖片授權已由專案方確認，本輪只審閱呈現方式。
 
@@ -37,7 +37,7 @@
 | Cinematic Elements | — | — | — | — | — | — | — |
 
 <a id="pages"></a>
-## 逐頁審閱｜8 站 × 5 頁
+## 逐頁審閱｜8 站 × 7 頁
 
 點選狀態即可開啟該頁。編輯時只改連結文字，保留網址，例如 `待審` → `需修改 DR-01` → `待複審 DR-01` → `核准`。若決定不採用某版，標為 `不採用` 並在決策紀錄註明原因，不計入核准數。
 
@@ -52,6 +52,19 @@
 | Cinematic Elements | Touch | [待審][ct-h] | [待審][ct-w] | [待審][ct-s] | [待審][ct-d] | [待審][ct-q] |
 | Cinematic Elements | Button | [待審][cb-h] | [待審][cb-w] | [待審][cb-s] | [待審][cb-d] | [待審][cb-q] |
 
+### 頁尾子頁｜Legal & Privacy
+
+| 風格 | 面板 | Wellness & Non-Medical Disclaimer | Strict Privacy Boundary |
+| --- | --- | --- | --- |
+| Gunmetal Athletic | Touch | [待審][gt-l] | [待審][gt-p] |
+| Gunmetal Athletic | Button | [待審][gb-l] | [待審][gb-p] |
+| Arctic Architectural | Touch | [待審][at-l] | [待審][at-p] |
+| Arctic Architectural | Button | [待審][ab-l] | [待審][ab-p] |
+| Thermal Biosync | Touch | [待審][tt-l] | [待審][tt-p] |
+| Thermal Biosync | Button | [待審][tb-l] | [待審][tb-p] |
+| Cinematic Elements | Touch | [待審][ct-l] | [待審][ct-p] |
+| Cinematic Elements | Button | [待審][cb-l] | [待審][cb-p] |
+
 ### 每頁看什麼
 
 | 頁面 | 建議審閱任務 |
@@ -61,6 +74,7 @@
 | Spaces | 比較 1:1 Single-Zone Setup 與 1:N Multi-Zone Setup；在手機卡片中確認每段比較文字屬於哪個方案。 |
 | Device | 找出面板、容量與安裝規格；開啟兩張工程圖確認標示可讀，並找到索取規格表的郵件入口。 |
 | Support | 找到對應面板的 FAQ、展開答案，再找出如何透過 Email 詢問安裝條件；不必寄出郵件。 |
+| Legal & Privacy | 從 Navigation 後方的頁尾連結分別開啟免責聲明與隱私說明，確認內容分開、返回首頁後仍在同一版本。 |
 | 全站共用 | 核對完整 Logo、標語、導覽順序與頁尾。橫向開啟選單，確認能捲到最後一項並使用 Email CTA。 |
 
 <a id="feedback"></a>
@@ -86,7 +100,7 @@
 <a id="decision"></a>
 ## 設計決策紀錄
 
-**目前未選定正式站設計。** 決策人應確認採用版本的五頁均已核准，或逐項列明接受的例外。保留先前輪次，變更決策時新增一列。
+**目前未選定正式站設計。** 決策人應確認採用版本的七頁均已核准，或逐項列明接受的例外。保留先前輪次，變更決策時新增一列。
 
 | 輪次／版本 | 採用風格與理由 | 面板呈現方式 | 保留／淘汰的元素 | 例外或待辦編號 | 決策人／日期 | 結論 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -94,6 +108,22 @@
 
 參考：[站點連結總表](../READMED.md) · [實作指南](../AGENT_IMPLEMENTATION_GUIDE.md) · [產品術語](../GLOSSARY.md)
 
+[gt-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/wellness-disclaimer.html
+[gt-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/privacy.html
+[gb-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-button-panel/wellness-disclaimer.html
+[gb-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-button-panel/privacy.html
+[at-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/arctic-architectural-touch-panel/wellness-disclaimer.html
+[at-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/arctic-architectural-touch-panel/privacy.html
+[ab-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/arctic-architectural-button-panel/wellness-disclaimer.html
+[ab-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/arctic-architectural-button-panel/privacy.html
+[tt-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/thermal-biosync-touch-panel/wellness-disclaimer.html
+[tt-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/thermal-biosync-touch-panel/privacy.html
+[tb-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/thermal-biosync-button-panel/wellness-disclaimer.html
+[tb-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/thermal-biosync-button-panel/privacy.html
+[ct-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/cinematic-elements-touch-panel/wellness-disclaimer.html
+[ct-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/cinematic-elements-touch-panel/privacy.html
+[cb-l]: https://ouroborosng.github.io/frostflow-marketing-prototype/cinematic-elements-button-panel/wellness-disclaimer.html
+[cb-p]: https://ouroborosng.github.io/frostflow-marketing-prototype/cinematic-elements-button-panel/privacy.html
 [gt-h]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/
 [gt-w]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/why-cold.html
 [gt-s]: https://ouroborosng.github.io/frostflow-marketing-prototype/gunmetal-athletic-touch-panel/spaces.html

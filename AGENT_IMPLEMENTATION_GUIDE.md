@@ -1,7 +1,7 @@
 # FROSTFLOW Monorepo Build & Native GitHub Pages Deployment Guide (For Coding Agent)
 
 ## 1. Architectural Scope & Non-Negotiable Constraints
-This Monorepo contains **8 completely standalone, production-layout Australian English (`en-AU`) static websites** (4 visual styles × 2 hardware specifications = 40 standalone HTML pages) plus governance documentation.
+This Monorepo contains **8 completely standalone, production-layout Australian English (`en-AU`) static websites** (4 visual styles × 2 hardware specifications × 7 pages = 56 standalone HTML pages) plus governance documentation.
 
 - **Native GitHub Pages Domain Only**: Do **NOT** add a `CNAME` file. Deployment targets GitHub's native URL (`https://<org-or-user>.github.io/<repo-name>/`).
 - **Zero Test UI / Zero Switcher Bars**: None of the 8 websites inside `apps/<slug>/` may contain style switchers, spec toggles, or prototype banners. Every site must remain ready for standalone root deployment.
@@ -12,6 +12,7 @@ This Monorepo contains **8 completely standalone, production-layout Australian E
   - Use **`FrostFlow Device`** / **`Device`** (never `machine`), **`Device Admin`** (never `System Admin`), and **`1:1 Single-Zone Setup`** / **`1:N Multi-Zone Setup`** (never `B2B` / `B2C`).
   - Never mention the internal `Web Portal`; direct all enquiries to `mailto:service@frost-flows.com`.
   - Maintain exact navigation order: `WHY COLD` → `SPACES` → `DEVICE` → `SUPPORT`.
+  - Keep `./wellness-disclaimer.html` and `./privacy.html` in the `Legal & Privacy` footer column immediately after `Navigation`, not in the header.
 
 ## 2. Eight Semantic Standalone Prototype Paths
 Once deployed via `.github/workflows/deploy-gh-pages.yml`, the sites resolve at:
