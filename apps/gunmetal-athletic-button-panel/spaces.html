@@ -3,21 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spaces (1:1 & 1:N) — FROSTFLOW Smart Ice-Shower System</title>
-  <meta name="description" content="FROSTFLOW Smart Ice-Shower Device: 190-litre ~3°C pre-chilled reservoir, dual-core offline safety shield, and private wearable recovery insights." />
+  <title>Spaces (1:1 & 1:N Setups) — FROSTFLOW | FrostFlow Device Configurations</title>
+  <meta name="description" content="Configure the 190-litre FrostFlow Device for a 1:1 Single-Zone private shower or a 1:N Multi-Zone gym and clinical recovery centre using a 1 cm flush waterproof button panel—zero shared plunge-tub maintenance." />
   <link rel="icon" type="image/png" href="./assets/logo-mark-white.png" />
   <link rel="stylesheet" href="./assets/style.css" />
 </head>
 <body class="theme-athletic">
   <header class="site-header">
     <div class="nav-shell">
-      <a class="brand-link" href="./index.html">
-        <img src="./assets/logo-mark-white.png" alt="FROSTFLOW Artemis Medallion" />
-        <span class="brand-wordmark">
-          <span class="brand-name">FROSTFLOW</span>
-          <span class="brand-tag">STAY UNCOMFORTABLE</span>
-        </span>
-      </a>
+      <a class="brand-link" href="./index.html"><img class="brand-logo-horizontal" src="./assets/logo-horizontal-white.png" alt="FROSTFLOW — Stay Uncomfortable" /></a>
       <button class="mobile-toggle" type="button" data-mobile-toggle aria-label="Toggle Menu">Menu ▾</button>
       <ul class="nav-links" data-nav-links>
         <li><a href="./why-cold.html" class="">Why Cold</a></li>
@@ -26,7 +20,7 @@
 <li><a href="./support.html" class="">Support</a></li>
       </ul>
       <div class="nav-actions">
-        <a class="btn btn-sm btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Enquiry%5D%20Site%20Assessment%20%26%20Pricing">Enquire Now</a>
+        <a class="btn btn-sm btn-primary" href="mailto:service@frost-flows.com?subject=%5BFrostFlow%20Enquiry%5D%20Site%20Assessment%20%26%20Pricing">Enquire via Email</a>
       </div>
     </div>
   </header>
@@ -43,36 +37,38 @@
 
         <div class="card" style="padding:28px; margin-bottom:36px;">
           <span class="card-num">ARCHITECTURAL DEPLOYMENT TOPOLOGY · 1:1 SINGLE-ZONE &amp; 1:N MULTI-ZONE</span>
-          <svg viewBox="0 0 880 220" width="100%" role="img" aria-label="FrostFlow 1:1 Single-Zone and 1:N Multi-Zone Architecture Diagram">
-      <rect x="16" y="24" width="230" height="172" rx="12" fill="#162B38" stroke="#2A6DE0" stroke-width="2"/>
-      <text x="131" y="62" text-anchor="middle" fill="#FFD07A" font-size="13.5" font-weight="700">FROSTFLOW DEVICE</text>
-      <text x="131" y="90" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="600">190 L ~3°C Pre-Chilled Reservoir</text>
-      <text x="131" y="116" text-anchor="middle" fill="#94A3B8" font-size="11.5">Dedicated Real-Time STM32 MCU</text>
-      <text x="131" y="138" text-anchor="middle" fill="#94A3B8" font-size="11.5">+ Motorised 3-Way Safety Cutoff Valve</text>
-      <text x="131" y="168" text-anchor="middle" fill="#2A6DE0" font-size="11.5" font-weight="700">Device Admin Remote App Control</text>
+          <div class="topo-flow" role="region" aria-label="FrostFlow 1:1 Single-Zone and 1:N Multi-Zone Architecture Diagram">
+            <div class="topo-core-box">
+              <span class="topo-kicker">FROSTFLOW DEVICE</span>
+              <h4>190 L ~3°C Pre-Chilled Reservoir</h4>
+              <ul class="topo-meta-list">
+                <li>Dedicated Real-Time Control MCU</li>
+                <li>Motorised 3-Way Safety Cutoff Valve</li>
+                <li>Device Admin Remote App Control</li>
+              </ul>
+            </div>
 
-      <line x1="246" y1="110" x2="540" y2="110" stroke="#FFD07A" stroke-width="2.5" stroke-dasharray="none"/>
-      <rect x="275" y="76" width="242" height="26" rx="6" fill="#162B38" stroke="#FFD07A" stroke-width="1"/>
-      <text x="396" y="93" text-anchor="middle" fill="#FFD07A" font-size="11" font-weight="700">Concealed In-Wall Industrial RS-485 Bus</text>
-      <text x="396" y="132" text-anchor="middle" fill="#94A3B8" font-size="11">+ Insulated Chilled Water Line (Concealed In-Wall)</text>
+            <div class="topo-connector">
+              <div class="topo-bus-pill">Concealed In-Wall Industrial RS-485 Wired Bus</div>
+              <div class="topo-line" aria-hidden="true"><span class="topo-arrow-h">→</span><span class="topo-arrow-v">↓</span></div>
+              <div class="topo-pipe-note">+ Insulated Chilled Water Line (Concealed In-Wall)</div>
+            </div>
 
-      <line x1="540" y1="48" x2="540" y2="172" stroke="#FFD07A" stroke-width="2.5"/>
-      <line x1="540" y1="48" x2="582" y2="48" stroke="#FFD07A" stroke-width="2.5"/>
-      <line x1="540" y1="110" x2="582" y2="110" stroke="#FFD07A" stroke-width="2.5"/>
-      <line x1="540" y1="172" x2="582" y2="172" stroke="#FFD07A" stroke-width="2.5"/>
-
-      <rect x="582" y="22" width="282" height="52" rx="10" fill="#162B38" stroke="#2A6DE0" stroke-width="1.5"/>
-      <text x="723" y="45" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">Shower Zone 01 (1:1 Single-Zone / Bay 1)</text>
-      <text x="723" y="64" text-anchor="middle" fill="#94A3B8" font-size="11">1 cm Flush Waterproof Tactile Push Buttons</text>
-
-      <rect x="582" y="84" width="282" height="52" rx="10" fill="#162B38" stroke="#2A6DE0" stroke-width="1.5" stroke-opacity="0.75"/>
-      <text x="723" y="107" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">Shower Zone 02 (1:N Multi-Zone Expansion)</text>
-      <text x="723" y="126" text-anchor="middle" fill="#94A3B8" font-size="11">1 cm Flush Waterproof Tactile Push Buttons</text>
-
-      <rect x="582" y="146" width="282" height="52" rx="10" fill="#162B38" stroke="#2A6DE0" stroke-width="1.5" stroke-opacity="0.55"/>
-      <text x="723" y="169" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">Shower Zone 03+ (Gym &amp; Clinical Bays)</text>
-      <text x="723" y="188" text-anchor="middle" fill="#94A3B8" font-size="11">1 cm Flush Waterproof Tactile Push Buttons</text>
-    </svg>
+            <div class="topo-zones-col">
+              <div class="topo-zone-item">
+                <strong>Shower Zone 01 (1:1 Single-Zone / Bay 1)</strong>
+                <span>1 cm Flush Waterproof Physical Button Panel</span>
+              </div>
+              <div class="topo-zone-item">
+                <strong>Shower Zone 02 (1:N Multi-Zone Expansion)</strong>
+                <span>1 cm Flush Waterproof Physical Button Panel</span>
+              </div>
+              <div class="topo-zone-item">
+                <strong>Shower Zone 03+ (Gym &amp; Clinical Bays)</strong>
+                <span>1 cm Flush Waterproof Physical Button Panel</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="grid-2">
@@ -86,7 +82,7 @@
               <li><strong>1 cm Ultra-Slim Wall Profile:</strong> Features a 1 cm ultra-slim flush waterproof stainless-steel push-button module with all wiring hidden inside internal wall conduit.</li>
               <li><strong>Effortless Device Admin Control:</strong> Remotely monitor water temperature and toggle Active or Inactive mode via the FrostFlow App at no subscription cost.</li>
             </ul>
-            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-1%20Single-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Enquire for 1:1 Single-Zone</a>
+            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-1%20Single-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:1 Setup</a>
           </div>
 
           <div class="card" id="multi-zone">
@@ -99,7 +95,7 @@
               <li><strong>Eliminate Plunge-Tub Labour:</strong> Fresh running chilled water removes daily draining, chemical balancing, filter scrubbing, and shared-water hygiene liability.</li>
               <li><strong>Protected Authority &amp; Member Privacy:</strong> Authorised Device Admins manage setpoints from the FrostFlow App while local configuration stays locked against casual tampering; individual biometric data remains strictly private to each user.</li>
             </ul>
-            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-Many%20Multi-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Enquire for 1:N Multi-Zone</a>
+            <a class="btn btn-primary" href="mailto:service@frost-flows.com?subject=%5B1-to-Many%20Multi-Zone%20Enquiry%5D%20FrostFlow%20Device" style="margin-top:auto;">Email Enquiry for 1:N Setup</a>
           </div>
         </div>
       </div>
@@ -116,7 +112,7 @@
             <thead>
               <tr>
                 <th>Dimension</th>
-                <th>FROSTFLOW Smart Ice-Shower Device</th>
+                <th>FrostFlow Device (190 L Core)</th>
                 <th>Traditional Ice Bath / Plunge Tub</th>
               </tr>
             </thead>
@@ -152,13 +148,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="brand-link" href="./index.html" style="margin-bottom:12px;">
-            <img src="./assets/logo-mark-white.png" alt="FROSTFLOW" />
-            <span class="brand-wordmark">
-              <span class="brand-name">FROSTFLOW</span>
-              <span class="brand-tag">STAY UNCOMFORTABLE</span>
-            </span>
-          </a>
+          <a class="brand-link" href="./index.html" style="margin-bottom:12px;"><img class="brand-logo-horizontal" src="./assets/logo-horizontal-white.png" alt="FROSTFLOW — Stay Uncomfortable" /></a>
           <p>The world's leading smart ice-shower brand—pioneering accessible, hygienic ~3°C cold therapy across private residences, athletic training centres, and clinical recovery spaces.</p>
         </div>
         <div>
@@ -175,7 +165,6 @@
           <strong style="color:var(--text-primary); text-transform:uppercase; font-size:0.8rem; letter-spacing:0.08em;">Enquiries &amp; Engineering</strong>
           <ul class="footer-links">
             <li><a href="mailto:service@frost-flows.com?subject=%5BFrostFlow%5D%20Project%20Enquiry">service@frost-flows.com</a></li>
-            <li><button type="button" class="btn btn-sm btn-outline" data-copy-email="service@frost-flows.com" style="margin-top:6px;">Copy Official Email</button></li>
             <li style="font-size:0.8rem; margin-top:6px;">Official Domain: frostflo.com</li>
           </ul>
         </div>
@@ -188,8 +177,6 @@
       <p style="margin-top:20px; font-size:0.78rem;">© 2026 FROSTFLOW (frostflo.com). All Rights Reserved.</p>
     </div>
   </footer>
-
-  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
   <script src="./assets/app.js"></script>
 </body>
 </html>

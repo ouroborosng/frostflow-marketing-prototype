@@ -34,3 +34,8 @@ git remote add origin git@github.com:<YOUR_ORG>/<YOUR_REPO>.git
 git push -u origin main
 ```
 Then in GitHub repository **Settings → Pages → Build and deployment → Source**, select **`GitHub Actions`**. The workflow `.github/workflows/deploy-gh-pages.yml` will automatically assemble `./dist` (with `.nojekyll` and zero `CNAME`) and publish all 8 standalone sites.
+
+## 4. Visual & Responsive Implementation Notes
+- **Approved Horizontal Logo with Tagline**: All 8 sites render the Horizontal Logo lockup including the `STAY UNCOMFORTABLE` tagline (`./assets/logo-horizontal-white.png` on dark themes, `./assets/logo-horizontal-blue.png` on Arctic Architectural) sized at `46px` in the sticky navbar and `54px` in the footer for crisp tagline legibility.
+- **Responsive Diagrams & Schematics**: `spaces.html` uses semantic responsive HTML/CSS (`.topo-flow`) that transitions from a 3-column horizontal bus on desktop to a vertical flow on mobile (`<= 960px`) without shrinking text; `device.html` renders `16:10` vector schematics (`object-fit: contain; height: auto`) so diagram labels are never cropped.
+- **Explicit Email CTAs**: Because V1 uses a zero-backend static architecture, every `mailto:service@frost-flows.com` CTA explicitly indicates an email action (e.g., `Enquire via Email`, `Email to Request Spec Sheet`, `Email for Site Checklist`).
